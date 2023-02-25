@@ -1,1 +1,1 @@
-Wanto to contibute? Check out the open issues!
+Want to to contibute? Check out the open issues!
